@@ -34,7 +34,7 @@ export default function Hero() {
                 <span>🚀</span> View My Work
               </a>
               <a
-                href="/resume.pdf"
+                href="/Aabid_Resume.pdf"
                 className="btn btn-outline"
                 download
                 id="hero-download-resume-btn"
